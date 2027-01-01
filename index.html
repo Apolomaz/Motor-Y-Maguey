@@ -1,135 +1,157 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <link rel="apple-touch-icon" href="logo.png" />
   <meta charset="utf-8" />
+  <link rel="apple-touch-icon" href="icon-180.png" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <meta name="theme-color" content="#0B2A66" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="Acre &amp; Pixel Card" />
+  <meta name="apple-mobile-web-app-title" content="Motor y Maguey" />
   <link rel="manifest" href="manifest.json" />
-  <title>Apolo Arellano — Acre &amp; Pixel</title>
-  <meta name="description" content="Apolo Arellano — Founder at Acre & Pixel AI. Contact: support@acreandpixel.com | 1-844-408-0204" />
+  <link rel="preload" href="fonts/Inter-Bold.woff2" as="font" type="font/woff2" crossorigin />
+  <title>Apolo Arellano · Motor y Maguey</title>
+  <meta name="description" content="Apolo Arellano, Founder at Motor y Maguey. Le damos motor a tu raíz. Contact: 1-844-408-0204 | support@acreandpixel.com" />
   <!-- Link previews must be present in the HTML for messaging-app crawlers. -->
   <link rel="canonical" href="https://apolomaz.github.io/acre_-_pixel_Business_car/" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Acre &amp; Pixel" />
-  <meta property="og:title" content="Apolo Arellano — Acre &amp; Pixel" />
-  <meta property="og:description" content="Founder · 1-844-408-0204 · support@acreandpixel.com. View my digital business card and get in touch." />
+  <meta property="og:site_name" content="Motor y Maguey" />
+  <meta property="og:title" content="Apolo Arellano · Motor y Maguey" />
+  <meta property="og:description" content="Le damos motor a tu raíz. Founder · 1-844-408-0204 · support@acreandpixel.com. View my digital business card and get in touch." />
   <meta property="og:url" content="https://apolomaz.github.io/acre_-_pixel_Business_car/" />
-  <meta property="og:image" content="https://apolomaz.github.io/acre_-_pixel_Business_car/business-card-preview.png?v=1" />
+  <meta property="og:image" content="https://apolomaz.github.io/acre_-_pixel_Business_car/business-card-preview.png?v=2" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Apolo Arellano, Founder at Acre &amp; Pixel. 1-844-408-0204. support@acreandpixel.com. acreandpixel.com." />
+  <meta property="og:image:alt" content="Apolo Arellano, Founder at Motor y Maguey. 1-844-408-0204. support@acreandpixel.com. motorymaguey.com." />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Apolo Arellano — Acre &amp; Pixel" />
-  <meta name="twitter:description" content="Founder · 1-844-408-0204 · support@acreandpixel.com. View my digital business card and get in touch." />
-  <meta name="twitter:image" content="https://apolomaz.github.io/acre_-_pixel_Business_car/business-card-preview.png?v=1" />
-  <meta name="twitter:image:alt" content="Apolo Arellano, Founder at Acre &amp; Pixel. 1-844-408-0204. support@acreandpixel.com. acreandpixel.com." />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <meta name="twitter:title" content="Apolo Arellano · Motor y Maguey" />
+  <meta name="twitter:description" content="Le damos motor a tu raíz. Founder · 1-844-408-0204 · support@acreandpixel.com. View my digital business card and get in touch." />
+  <meta name="twitter:image" content="https://apolomaz.github.io/acre_-_pixel_Business_car/business-card-preview.png?v=2" />
+  <meta name="twitter:image:alt" content="Apolo Arellano, Founder at Motor y Maguey. 1-844-408-0204. support@acreandpixel.com. motorymaguey.com." />
   <style>
+    @font-face{font-family:Inter;src:url(fonts/Inter-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+    @font-face{font-family:Inter;src:url(fonts/Inter-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+    @font-face{font-family:Inter;src:url(fonts/Inter-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+    @font-face{font-family:"Inter Display";src:url(fonts/InterDisplay-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
     :root{
-      --brand-green:#326d4d;
-      --brand-blue:#3498bb;
-      --brand-white:#f8fdf9;
-      --brand-gray:#a8a49c;
-      --accent:#3498bb;
-      --card-width:360px;
-      --radius:12px;
-      --shadow: 0 10px 30px rgba(0,0,0,0.08);
+      --noche:#0B2A66;
+      --motor:#1560B8;
+      --cielo:#5CB8F2;
+      --tinta:#0A1F44;
+      --oro:#FFC02E;
+      --naranja:#FF4F2E;
+      --barro:#C2361B;
+      --crema:#FFF3DC;
+      --card-width:380px;
+      --radius:22px;
     }
-    html,body{height:100%;margin:0;background:#efefee;font-family:Inter, "Helvetica Neue", Arial, sans-serif;color:#222;}
-    .wrap{min-height:100%;display:flex;align-items:center;justify-content:center;padding:36px 18px;box-sizing:border-box}
-    .card{
-      width:100%;
-      max-width:var(--card-width);
-      background:var(--brand-white);
-      border-radius:var(--radius);
-      box-shadow:var(--shadow);
-      padding:20px;
-      box-sizing:border-box;
-      border-top:6px solid var(--brand-green);
-    }
-    .logo-box{display:flex;align-items:center;justify-content:center;margin-bottom:12px}
-    .logo-img{width:110px;height:auto;border-radius:8px;display:block}
-    h1{margin:6px 0 2px;font-size:22px;color:var(--brand-green);text-align:center}
-    .role{margin:0;color:#444;text-align:center;font-size:14px}
-    .tag{margin:10px 0 14px;text-align:center;color:var(--brand-blue);font-style:italic;font-size:13px;font-weight:600;}
-    .info{display:flex;flex-direction:column;gap:8px;padding:0 6px;color:#444;font-size:15px}
-    .row{display:flex;align-items:center;gap:8px;color:#555;font-size:14px}
-    .row .icon{width:20px;text-align:left;color:var(--brand-green)}
-    .row a{color:var(--brand-green);text-decoration:none;font-weight:600}
+    html,body{margin:0;background:var(--crema);font-family:Inter,"Helvetica Neue",Arial,sans-serif;color:var(--tinta);-webkit-text-size-adjust:100%}
+    .wrap{display:flex;justify-content:center;padding:28px 16px 20px;box-sizing:border-box}
+    .card{width:100%;max-width:var(--card-width);background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 16px 40px rgba(11,42,102,.16)}
+    .logo-box{display:flex;justify-content:center;padding:18px 20px 16px}
+    .logo-img{width:250px;max-width:100%;height:auto;display:block}
 
-    .bottom{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-top:14px;flex-wrap:wrap}
-    .qr{background:#fff;padding:8px;border-radius:8px;box-shadow:0 4px 10px rgba(0,0,0,0.04);display:flex;align-items:center;justify-content:center}
-    .qr img{width:84px;height:84px;display:block}
-    .actions{display:flex;flex-direction:column;gap:10px;margin-left:auto;min-width:140px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 12px;border-radius:8px;background:var(--brand-green);color:#fff;text-decoration:none;font-weight:700;box-shadow:0 6px 14px rgba(0,0,0,0.06)}
-    .btn.book{display:flex;width:100%;box-sizing:border-box;margin-top:16px;padding:13px 12px;font-size:17px}
-    .btn.secondary{background:transparent;border:2px solid var(--brand-blue);color:var(--brand-blue);font-weight:700}
-    .social{display:flex;justify-content:center;gap:12px;margin-top:14px}
-    .social a{font-size:18px;color:#5a5a5a;text-decoration:none}
-    .social a:hover{color:var(--brand-green);transform:scale(1.05)}
-    #about{max-width:760px;margin:18px auto 48px;padding:0 18px;color:#444;line-height:1.45}
-    #about .headline{font-weight:700;color:var(--brand-green);margin-bottom:6px}
-    @media (max-width:420px){
-      .card{padding:16px}
-      .logo-img{width:92px}
-      .qr img{width:74px;height:74px}
-      .actions{min-width:unset;flex-direction:row;justify-content:flex-end}
-      .actions .btn{padding:8px 10px}
+    .hero{position:relative;background:linear-gradient(180deg,var(--noche) 0%,var(--motor) 72%,#2f7fce 100%);padding:26px 20px 58px;text-align:center;color:#fff}
+    .hero h1{margin:0;font-family:"Inter Display",Inter,sans-serif;font-weight:700;font-size:34px;line-height:1.1;letter-spacing:-.01em}
+    .hero .role{margin:8px 0 0;font-size:16px;font-weight:600;color:var(--crema)}
+    .hero .sky,.hero .land{position:absolute;left:0;width:100%;display:block}
+    .hero .sky{top:0;height:100%}
+    .hero .land{bottom:-1px;height:40px}
+    .hero h1,.hero .role{position:relative}
+
+    .body{padding:16px 20px 20px}
+    .info{display:flex;flex-direction:column}
+    .row{display:flex;align-items:center;gap:12px;min-height:48px;padding:6px 0;box-sizing:border-box;text-decoration:none;color:var(--motor);font-size:16px;font-weight:600;border-bottom:1px solid #f1e6cf}
+    .row:last-child{border-bottom:0}
+    .row span:last-child{min-width:0;overflow-wrap:anywhere}
+    .icon{flex:none;display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:var(--crema);color:var(--noche)}
+    .icon svg{width:19px;height:19px}
+
+    .btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:8px 14px;box-sizing:border-box;border:0;border-radius:999px;background:var(--motor);color:#fff;font:700 15px/1.2 Inter,"Helvetica Neue",Arial,sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+    .btn.book{width:100%;min-height:54px;margin-top:12px;background:var(--naranja);color:var(--tinta);font-size:17px;box-shadow:0 8px 18px rgba(255,79,46,.28)}
+    .btn.book svg{width:20px;height:20px;flex:none}
+    .btn.secondary{background:#fff;border:2px solid var(--motor);color:var(--motor)}
+    a:focus-visible,button:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+
+    .bottom{display:flex;gap:16px;align-items:center;margin-top:18px}
+    .qr{flex:none;background:#fff;overflow:hidden;border:2px solid var(--tinta);border-radius:14px}
+    .qr img{width:150px;height:150px;display:block;margin:-8px}
+    .actions{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}
+
+    .social{display:flex;justify-content:center;gap:14px;margin-top:18px}
+    .social a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--noche);color:var(--crema)}
+    .social svg{width:20px;height:20px}
+
+    @media (max-width:360px){
+      .hero h1{font-size:31px}
+      .body{padding:14px 16px 18px}
+      .row{font-size:15px;gap:10px}
+      .bottom{gap:12px}
+      .qr img{width:130px;height:130px;margin:-7px}
+      .btn{font-size:14px;padding:8px}
+      .btn.book{font-size:16px}
     }
+
+    #about{max-width:var(--card-width);margin:0 auto 40px;padding:8px 24px 0;box-sizing:border-box;line-height:1.55;font-size:15px}
+    #about .headline{font-weight:700;font-size:18px;color:var(--noche)}
+    #about .tag{margin:4px 0 10px;font-weight:600;color:var(--barro)}
+    #about p{margin:0}
   </style>
 </head>
 <body>
   <div class="wrap">
     <article class="card" role="article" aria-label="Digital business card for Apolo Arellano">
       <div class="logo-box">
-        <!-- using the logo in the same folder -->
-        <img src="logo.png" alt="Acre & Pixel AI logo" class="logo-img" onerror="this.style.display='none'"/>
+        <img src="logo-motor-y-maguey.svg" alt="Motor y Maguey logo. Le damos motor a tu raíz" class="logo-img" width="250" height="56" onerror="this.onerror=null;this.src='logo.png';this.style.height='auto'"/>
       </div>
 
-      <h1>Apolo Arellano</h1>
-      <p class="role">Founder</p>
-      <p class="tag">Marketing Built by a Landscaper, for Landscapers</p>
+      <header class="hero">
+        <svg class="sky" viewBox="0 0 380 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="#FFC02E"><circle cx="34" cy="30" r="3"/><circle cx="62" cy="88" r="2.300"/><circle cx="346" cy="30" r="3"/><circle cx="318" cy="88" r="2.300"/><circle cx="22" cy="66" r="2"/><circle cx="358" cy="66" r="2"/></g></svg>
+        <h1>Apolo Arellano</h1>
+        <p class="role">Founder</p>
+        <svg class="land" viewBox="0 0 380 40" preserveAspectRatio="none" aria-hidden="true"><path d="M-5 16C90 2 150 8 200 17s130 12 185 0V46H-5Z" fill="#FF4F2E" stroke="#0A1F44" stroke-width="3.500"/></svg>
+      </header>
 
-      <section class="info" aria-label="contact information">
-        <div class="row"><span class="icon">📞</span><span>Phone: <a href="tel:+18444080204">1-844-408-0204</a></span></div>
-        <div class="row"><span class="icon">✉️</span><span>Email: <a href="mailto:support@acreandpixel.com">support@acreandpixel.com</a></span></div>
-        <div class="row"><span class="icon">🌐</span><span>Website: <a href="https://acreandpixel.com" target="_blank" rel="noopener">acreandpixel.com</a></span></div>
-      </section>
+      <div class="body">
+        <section class="info" aria-label="contact information">
+          <a class="row" href="tel:+18444080204"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8.100 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.3 1.800.6 2.800.7a2 2 0 0 1 1.700 2z"/></svg></span><span>1-844-408-0204</span></a>
+          <a class="row" href="mailto:support@acreandpixel.com"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2.500"/><path d="m3 7 9 6 9-6"/></svg></span><span>support@acreandpixel.com</span></a>
+          <a class="row" href="https://motorymaguey.com" target="_blank" rel="noopener"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c3 3 4 6.500 4 10s-1 7-4 10c-3-3-4-6.500-4-10s1-7 4-10z"/></svg></span><span>motorymaguey.com</span></a>
+        </section>
 
-      <a class="btn book" href="https://calendar.app.google/cMFiTFrrAofhnm2e8" id="bookBtn" target="_blank" rel="noopener">📅 Book a Free Intro Call</a>
+        <a class="btn book" href="https://calendar.app.google/cMFiTFrrAofhnm2e8" id="bookBtn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2.500"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg>Book a Free Intro Call</a>
 
-      <div class="bottom">
-        <div class="qr" aria-hidden="false">
-          <!-- QR loaded from same folder -->
-          <img src="qr_code_main.png" alt="Scan to save contact (QR)" onerror="this.style.display='none'"/>
+        <div class="bottom">
+          <div class="qr">
+            <!-- QR loaded from same folder. It opens apolo-arellano.vcf: keep that file name. -->
+            <img src="qr_code_main.png" alt="Scan to save contact (QR)" onerror="this.style.display='none'"/>
+          </div>
+
+          <div class="actions" role="group" aria-label="actions">
+            <a class="btn" href="apolo-arellano.vcf" id="contactBtn">Contact Me</a>
+            <a class="btn secondary" href="#about" id="learnMore">Learn More</a>
+            <button type="button" class="btn secondary" id="shareBtn">Share</button>
+          </div>
         </div>
 
-        <div class="actions" role="group" aria-label="actions">
-          <a class="btn" href="apolo-arellano.vcf" id="contactBtn">Contact Me</a>
-          <a class="btn secondary" href="#about" id="learnMore">Learn More</a>
-          <a class="btn secondary" id="shareBtn">Share</a>
+        <div class="social">
+          <a href="https://www.facebook.com/profile.php?id=100076299642699&mibextid=wwXIfr&mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="facebook"><svg viewBox="0 0 320 512" fill="currentColor" aria-hidden="true"><path d="M279.140 288l14.220-92.660h-88.910v-60.130c0-25.350 12.420-50.060 52.240-50.060h40.420V6.260S260.430 0 225.360 0c-73.220 0-121.080 44.380-121.080 124.720v70.620H22.890V288h81.390v224h100.170V288z"/></svg></a>
+          <a href="https://www.instagram.com/motorymaguey" target="_blank" rel="noopener" aria-label="instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5.500"/><circle cx="12" cy="12" r="4.300"/><circle cx="17.500" cy="6.500" r=".6" fill="currentColor"/></svg></a>
         </div>
-      </div>
-
-      <div class="social" aria-hidden="false">
-        <a href="https://www.facebook.com/profile.php?id=100076299642699&mibextid=wwXIfr&mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="facebook"><i class="fab fa-facebook-f"></i></a>
-        <a href="https://www.instagram.com/acreandpixel?igsh=NTc4MTIwNjQ2YQ%3D%3D&utm_source=qr" target="_blank" rel="noopener" aria-label="instagram"><i class="fab fa-instagram"></i></a>
       </div>
     </article>
   </div>
 
   <section id="about" aria-label="about me">
-    <div style="max-width:760px;margin:18px auto 48px;padding:0 18px;">
-      <div class="headline">About Acre & Pixel AI</div>
-      <p>🌿 Former landscaper | Digital Pro<br>
+    <div class="headline">About Motor y Maguey</div>
+    <p class="tag">Marketing Built by a Landscaper, for Landscapers</p>
+    <p>🌿 Former landscaper | Digital Pro<br>
 💻 Web Design & SEO for the Green Industry<br>
 🤖 AI Automation: Never miss a lead again<br>
 📈 I build the systems so you can stay in the field</p>
-    </div>
   </section>
 
   <script>
@@ -143,7 +165,7 @@
     document.getElementById('shareBtn').addEventListener('click', function(){
       if (navigator.share) {
         navigator.share({
-          title: 'Apolo Arellano — Acre & Pixel',
+          title: 'Apolo Arellano · Motor y Maguey',
           text: 'Check out my business card',
           url: window.location.href
         }).catch(console.error);
@@ -162,7 +184,7 @@
       var logo = document.querySelector('.logo-img');
       var qr = document.querySelector('.qr img');
       if(logo && logo.complete && typeof logo.naturalWidth !== "undefined" && logo.naturalWidth === 0){
-        console.warn('Logo not found: expected "logo.png" in same folder as index.html');
+        console.warn('Logo not found: expected "logo-motor-y-maguey.svg" in same folder as index.html');
       }
       if(qr && qr.complete && typeof qr.naturalWidth !== "undefined" && qr.naturalWidth === 0){
         console.warn('QR not found: expected "qr_code_main.png" in same folder as index.html');
